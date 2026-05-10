@@ -1,0 +1,10 @@
+# Node (Frontend)
+node_modules/
+npm-debug.log
+.env
+
+# Python (Backend)
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
